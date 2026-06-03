@@ -1,20 +1,12 @@
 # Simulatore di Circuiti Quantistici in C
 
-Questo progetto consiste in un **simulatore di circuiti quantistici**, rappresentati principalmente da:
+Un **simulatore di circuiti quantistici**, rappresentati principalmente da:
 - **qubits**, di cui sono forniti gli stati iniziali;
 - **porte quantistiche**, equivalenti a matrici bidimensionali di numeri complessi.
 
 Il simulatore permette di ottenere lo **stato finale** del circuito simulato, ottenuto in seguito a una fase di **evoluzione unitaria** guidata dall'applicazione (in ordine) delle varie porte quantistiche definite, ed eventualmente anche una **misurazione probabilistica sui possibili valori di uscita** del circuito, se indicato dall'utente esecutore.
 
-Il progetto è realizzato interamente in **C**, esclusivamente utilizzando librerie standard.
-
-___
-
-### Informazioni generali
-
-Nome e cognome: **Raul Iscu Lacatusu**  
-Matricola: **2178309**  
-Appello di riferimento: **Sistemi Operativi 2 (giugno 2026)**
+Il progetto è realizzato interamente in **C**, esclusivamente utilizzando librerie standard. E' stato creato come progetto conclusivo per l'esame di Sistemi Operativi 2 del corso di laurea di Informatica, all'Università "La Sapienza" di Roma.
 
 ___
 
